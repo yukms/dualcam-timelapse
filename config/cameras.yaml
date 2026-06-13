@@ -1,0 +1,17 @@
+cameras:
+  Hangang:
+    port: null
+    iso: "800"
+    aperture: "8"
+    shutter: "1/500"
+    output_dir: "~/Desktop/Camera/Timelapse/Hangang"
+  Nakdong:
+    port: null
+    iso: "800"
+    aperture: "8"
+    shutter: "1/500"
+    output_dir: "~/Desktop/Camera/Timelapse/Nakdong"
+
+timelapse:
+  interval_seconds: 10
+  total_photos: 3
