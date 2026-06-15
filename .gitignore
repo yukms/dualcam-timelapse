@@ -5,5 +5,5 @@ __pycache__/
 venv/
 .env
 .DS_Store
-Timelapse/
+dualcam_result/
 laguna/
